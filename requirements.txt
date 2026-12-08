@@ -1,0 +1,7 @@
+# Model evaluation (run_evaluation.py). The deterministic scorer in
+# src/evaluate.py needs only the Python standard library.
+datasets>=2.20
+transformers>=4.44
+accelerate>=0.33
+torch>=2.3
+sentencepiece>=0.2
