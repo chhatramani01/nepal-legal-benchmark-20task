@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Nepal Legal Benchmark (NyayaLM Bench): 2,100-item bilingual evaluation set, 20 tasks"
+message: "If you use this benchmark, please cite it as below."
+type: dataset
+authors:
+  - name: "NyayaLM team"
+license: CC-BY-4.0
+version: "2.0.0"
+year: 2026
+url: "https://huggingface.co/datasets/chhatramani/nepal-legal-benchmark-20task"
+repository-code: "https://github.com/chhatramani01/nepal-legal-benchmark-20task"
+keywords:
+  - law
+  - legal
+  - benchmark
+  - nepal
+  - nepali
+  - bilingual
+  - evaluation
